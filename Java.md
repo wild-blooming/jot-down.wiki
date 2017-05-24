@@ -1,0 +1,1 @@
+lambda expression -> classes with one method
