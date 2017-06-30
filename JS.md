@@ -4,8 +4,6 @@ values as follows, performing no type conversion:
 • If both values are null or both values are undefined, they are equal.
 • If both values are the boolean value true or both are the boolean value false, they
 are equal.
-4.9 Relational Expressions | 71
-Core JavaScript
 • If one or both values is NaN, they are not equal. The NaN value is never equal to any
 other value, including itself! To check whether a value x is NaN, use x !== x. NaN is
 the only value of x for which this expression will be true.
@@ -21,6 +19,7 @@ String.localeCompare() in Part III for another way to compare strings.
 • If both values refer to the same object, array, or function, they are equal. If they
 refer to different objects they are not equal, even if both objects have identical
 properties.
+
 The equality operator == is like the strict equality operator, but it is less strict. If the
 values of the two operands are not the same type, it attempts some type conversions
 and tries the comparison again:
