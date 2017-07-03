@@ -1,5 +1,5 @@
 error-correcting code,adding  redundant bits,method for handling errors.
-another approach,**ARQ**,Automatic Repeat Request.
+another approach,****ARQ****,Automatic Repeat Request.
 
 **ACK**,Acknowledgment,receiver has received a packet,signal to the sender.
 
