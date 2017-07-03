@@ -1,3 +1,5 @@
+### Why nested functions
+
 ### The strict equality operator === 
 evaluates its operands, and then compares the two
 values as follows, performing no type conversion:
