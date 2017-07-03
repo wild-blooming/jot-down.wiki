@@ -1,4 +1,4 @@
-## The strict equality operator === 
+### The strict equality operator === 
 evaluates its operands, and then compares the two
 values as follows, performing no type conversion:
 • If the two values have different types, they are not equal.
