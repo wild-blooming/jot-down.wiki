@@ -1,4 +1,6 @@
 ### Why closure/nested functions
+make global var private with closure.
+reach nested function from outside???
 
 ### The strict equality operator === 
 evaluates its operands, and then compares the two
