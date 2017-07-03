@@ -1,4 +1,4 @@
-### Why nested functions
+### Why closure/nested functions
 
 ### The strict equality operator === 
 evaluates its operands, and then compares the two
