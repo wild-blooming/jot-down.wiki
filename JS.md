@@ -21,7 +21,7 @@ String.localeCompare() in Part III for another way to compare strings.
 refer to different objects they are not equal, even if both objects have identical
 properties.
 
-###The equality operator == 
+### The equality operator == 
 is like the strict equality operator, but it is less strict. If the
 values of the two operands are not the same type, it attempts some type conversions
 and tries the comparison again:
