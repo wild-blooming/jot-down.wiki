@@ -1,6 +1,7 @@
 Chrome 插件：switch off sound when switch tab or detect matched pattern url
 
-page-visit duration:页面驻留时间计算 domain only or detailed page?
+_page-visit duration:页面驻留时间计算 _
+domain only or detailed page?
 collect user data? -> analysing user behaviors
 
 send mail later,python,app script,launchd,java
