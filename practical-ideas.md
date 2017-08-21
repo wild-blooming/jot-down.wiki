@@ -1,6 +1,6 @@
 Chrome 插件：switch off sound when switch tab or detect matched pattern url
 
-_page-visit duration:页面驻留时间计算 _
+<s>page-visit duration:页面驻留时间计算</s>
 domain only or detailed page?
 collect user data? -> analysing user behaviors
 
