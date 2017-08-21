@@ -23,7 +23,7 @@ chrome.windows.Window.left
 
 同性恋王国，出现婴儿
 
-wechat:auto answer video call and switch to rear camera or web broadcast baby
+wechat:auto answer video call and switch to rear camera or web live baby
 
 way to automatic store username,pwd when detected
 
